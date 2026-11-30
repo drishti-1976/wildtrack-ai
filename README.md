@@ -4,7 +4,7 @@
 
 WildTrack AI identifies wild animal species from photos of their footprints. Upload a track photo and the system tells you the **track family** (canine, feline, bear, hoofed…) and the **most likely species** — with honest confidence scores that say *"uncertain"* when the model isn't sure.
 
-![WildTrack AI identifying a wild turkey track](assets/screenshot.png)
+![WildTrack AI identifying a wild turkey track](screenshot.png)
 
 ## ✨ Highlights
 
