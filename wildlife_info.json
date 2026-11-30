@@ -1,0 +1,163 @@
+{
+  "_note": "Curated wildlife facts, kept separate from model output by design. Fields: sci = scientific name, habitat, range = general distribution, about = basic characteristics. Track identification notes live on the group entries, where they are reliable.",
+  "groups": {
+    "Canine (dog family)": {
+      "track_notes": "4 toes on front and rear feet, claw marks usually visible, overall oval shape. An X-shape can be drawn between the toe and heel pads. Tracks often follow a purposeful straight line (direct register trot).",
+      "members_hint": "Wolves, coyotes, foxes and domestic dogs."
+    },
+    "Feline (cat family)": {
+      "track_notes": "4 toes, almost never claw marks (cats walk with claws retracted), round overall shape. Heel pad has two lobes at the front and three at the rear. Typically wider than long compared to canine tracks.",
+      "members_hint": "Mountain lion, bobcat, lynx and domestic cats."
+    },
+    "Bear": {
+      "track_notes": "5 toes with claw marks; large, flat-footed (plantigrade) prints. The rear track resembles a human footprint with claws. Front and rear differ strongly in length.",
+      "members_hint": "Black bear and brown bear."
+    },
+    "Hoofed animal": {
+      "track_notes": "Cloven (two-part) heart-shaped hooves for deer, boar and relatives; dewclaw marks may show in soft ground or snow. Shape and splay distinguish species but overlap heavily.",
+      "members_hint": "Deer, moose, elk, boar, peccary, sheep, cattle and horses."
+    },
+    "Weasel family": {
+      "track_notes": "5 toes front and rear (inner toe may not register), small roundish prints. Classic gait is a 2x2 bounding pattern leaving paired tracks. Size ranges hugely, from tiny weasels to wolverine.",
+      "members_hint": "Weasels, mink, martens, fisher, otters, badgers and wolverine."
+    },
+    "Skunk": {
+      "track_notes": "5 toes on all feet with long, obvious fore-claw marks from digging. Flat-footed, waddling trail pattern with short strides.",
+      "members_hint": "Striped, spotted and hog-nosed skunks."
+    },
+    "Raccoon & Opossum": {
+      "track_notes": "Hand-like prints with 5 long finger-shaped toes. Opossum rear feet show an opposable 'thumb' sticking out sideways. Front and rear often land side by side.",
+      "members_hint": "Raccoons and the Virginia opossum."
+    },
+    "Rabbit & Hare": {
+      "track_notes": "Classic Y-shaped hop groups: two large parallel rear prints land ahead of two smaller staggered front prints. Furry soles blur toe detail.",
+      "members_hint": "Cottontails, hares and jackrabbits."
+    },
+    "Small rodent": {
+      "track_notes": "4 toes on front feet, 5 on rear. Hopping pairs with the larger rear prints ahead of front prints; sometimes a tail drag line. Individual species are very hard to separate by track alone.",
+      "members_hint": "Squirrels, chipmunks, rats, mice, voles and gophers."
+    },
+    "Large rodent": {
+      "track_notes": "Beavers show large webbed rear feet and a wide flat tail drag; porcupines show a pebbly-textured pad with long claws and a toed-in waddle; marmots and groundhogs leave stocky 4/5-toe prints near burrows.",
+      "members_hint": "Beavers, porcupine, coypu, groundhog and marmots."
+    },
+    "Game bird": {
+      "track_notes": "3 thick forward toes, often with a small or absent rear toe mark. Tracks form a walking line, frequently many together. Larger and stouter than songbird tracks.",
+      "members_hint": "Turkey, grouse, quail and pheasant."
+    },
+    "Songbird & Dove": {
+      "track_notes": "Thin, delicate tracks: 3 forward toes and 1 long rear toe. Songbirds usually hop (paired tracks); doves and pigeons walk (alternating line).",
+      "members_hint": "Crows, jays, robins, sparrows, pigeons and doves."
+    },
+    "Webbed waterbird": {
+      "track_notes": "3 forward toes connected by webbing that prints as a triangular outline; rear toe small or absent. Usually near water, in mud or wet sand.",
+      "members_hint": "Geese, ducks, gulls, pelicans and coots."
+    },
+    "Wading/shore bird": {
+      "track_notes": "Long, thin, widely-spread toes with little or no webbing. Herons leave very large 4-toed tracks with a long stride along shorelines; sandpipers leave tiny versions in wet mud.",
+      "members_hint": "Herons and shorebirds such as sandpipers."
+    },
+    "Raptor & Owl": {
+      "track_notes": "Strong toes with deep talon marks. Owls often show a K- or X-like arrangement (two toes forward, two back-ish). Tracks are rare — these birds spend little time walking.",
+      "members_hint": "Owls, vultures and eagles."
+    },
+    "X-track bird (zygodactyl)": {
+      "track_notes": "Unmistakable X-shaped track: two toes forward, two toes backward. Roadrunner X-tracks run in long lines on desert ground; flickers leave them near anthills.",
+      "members_hint": "Greater roadrunner and northern flicker."
+    },
+    "Armadillo": {
+      "track_notes": "Claw-dominated prints (4 toes front, 5 rear, long middle claws), often with drag marks from the shell or tail, alongside characteristic snuffle-digs.",
+      "members_hint": "Nine-banded armadillo."
+    },
+    "Reptile & Amphibian": {
+      "track_notes": "Toads leave tiny 4/5-toed hopping prints. Alligators leave large 5-toed splayed prints beside a heavy tail drag groove. Usually at the muddy edge of water.",
+      "members_hint": "Toads, frogs and the American alligator."
+    }
+  },
+  "species": {
+    "Gray Wolf": {"sci": "Canis lupus", "habitat": "Forests, tundra, mountains and grasslands", "range": "Northern North America, Europe and Asia", "about": "The largest wild canine (25-60 kg), living and hunting in family packs with large territories."},
+    "Coyote": {"sci": "Canis latrans", "habitat": "Extremely adaptable: prairies, deserts, forests and cities", "range": "North and Central America", "about": "A medium canine (8-20 kg) famous for its adaptability and evening howls; thrives even in urban areas."},
+    "Domestic Dog": {"sci": "Canis familiaris", "habitat": "Lives alongside humans everywhere", "range": "Worldwide", "about": "Domesticated from wolves over 15,000 years ago; track size varies enormously with breed and overlaps wild canines."},
+    "Red Fox": {"sci": "Vulpes vulpes", "habitat": "Woodland edges, farmland, suburbs", "range": "North America, Europe, Asia; introduced to Australia", "about": "The most widespread wild carnivore on Earth (4-8 kg), recognizable by its rusty coat and white-tipped tail."},
+    "Kit Fox": {"sci": "Vulpes macrotis", "habitat": "Deserts and arid scrubland", "range": "Southwestern USA and northern Mexico", "about": "A tiny desert fox (1.5-3 kg) with oversized ears for heat control; mostly nocturnal."},
+    "Gray Fox": {"sci": "Urocyon cinereoargenteus", "habitat": "Brushy woodland and rocky terrain", "range": "Southern Canada to northern South America", "about": "One of the only canines that climbs trees, using semi-retractable claws; grizzled gray coat with rusty sides."},
+    "Mountain Lion": {"sci": "Puma concolor", "habitat": "Mountains, forests and deserts with cover", "range": "Western North America through South America", "about": "Also called cougar or puma (30-80 kg); the widest-ranging large cat in the Americas, a solitary ambush hunter."},
+    "Bobcat": {"sci": "Lynx rufus", "habitat": "Forests, swamps, deserts and suburban edges", "range": "Southern Canada to central Mexico", "about": "A stocky spotted cat (6-14 kg) with a short 'bobbed' tail; the most common wild cat in North America."},
+    "Canada Lynx": {"sci": "Lynx canadensis", "habitat": "Boreal (snow) forests", "range": "Canada, Alaska and northern US mountains", "about": "Snow specialist with huge furry paws that act as snowshoes; its fortunes track the snowshoe hare population cycle."},
+    "Eurasian Lynx": {"sci": "Lynx lynx", "habitat": "Dense temperate and boreal forests", "range": "Europe through Siberia and Central Asia", "about": "The largest lynx (15-30 kg), with ear tufts and a preference for deer-sized prey."},
+    "Domestic Cat": {"sci": "Felis catus", "habitat": "Homes, farms and feral colonies", "range": "Worldwide", "about": "Domesticated roughly 10,000 years ago; its small round four-toed track shows no claws, like all cats."},
+    "American Black Bear": {"sci": "Ursus americanus", "habitat": "Forests and mountains", "range": "North America from Alaska to Mexico", "about": "North America's most common bear (60-250 kg); an omnivore and excellent tree climber that hibernates in winter."},
+    "Brown Bear": {"sci": "Ursus arctos", "habitat": "Forests, tundra and coastal rivers", "range": "Northwestern North America (grizzly), Europe and Asia", "about": "A massive omnivore (100-600 kg) with a distinctive shoulder hump and very long fore-claws for digging."},
+    "Mule Deer": {"sci": "Odocoileus hemionus", "habitat": "Open forests, sagebrush and foothills", "range": "Western North America", "about": "Named for its large mule-like ears; escapes predators with a distinctive four-footed bounce called stotting."},
+    "White-Tailed Deer": {"sci": "Odocoileus virginianus", "habitat": "Forest edges and farmland", "range": "Southern Canada to South America", "about": "The most abundant wild deer in the Americas; flashes the white underside of its tail as an alarm signal."},
+    "Western Roe Deer": {"sci": "Capreolus capreolus", "habitat": "Woodland edges and fields", "range": "Europe and parts of western Asia", "about": "A small, graceful European deer (15-35 kg) whose tiny heart-shaped slots are a classic track in European mud."},
+    "Red Deer": {"sci": "Cervus elaphus", "habitat": "Open woodland, moorland and mountains", "range": "Europe, parts of Asia and North Africa", "about": "Europe's largest common deer; stags carry large branched antlers and roar during the autumn rut."},
+    "Moose": {"sci": "Alces alces", "habitat": "Boreal forests with lakes and wetlands", "range": "Northern North America, Scandinavia and Russia", "about": "The largest deer on Earth (300-700 kg); a strong swimmer that feeds heavily on aquatic plants. Called elk in Europe."},
+    "Wild Boar": {"sci": "Sus scrofa", "habitat": "Forests, marshes and farmland", "range": "Native to Europe, Asia and North Africa; introduced widely including the Americas", "about": "A powerful omnivorous pig whose rooting tears up ground; rounded cloven tracks with prominent dewclaws."},
+    "Collared Peccary": {"sci": "Dicotyles tajacu", "habitat": "Deserts, scrub and tropical forests", "range": "Southwestern USA to Argentina", "about": "A pig-like native of the Americas (also called javelina) that lives in herds and gives off a strong musk."},
+    "Bighorn Sheep": {"sci": "Ovis canadensis", "habitat": "Steep rocky cliffs and canyons", "range": "Western North American mountains and deserts", "about": "Rams carry massive curled horns and clash head-on in autumn; blocky, straight-edged tracks grip rock."},
+    "American Mink": {"sci": "Neogale vison", "habitat": "Riverbanks, lakeshores and marshes", "range": "North America; introduced in Europe and South America", "about": "A semi-aquatic hunter (0.5-1.5 kg) with glossy dark fur, never far from water."},
+    "American Badger": {"sci": "Taxidea taxus", "habitat": "Open grasslands and prairies", "range": "Central and western North America", "about": "A powerful flat-bodied digger that excavates ground squirrels; its long fore-claws dominate its tracks."},
+    "European Badger": {"sci": "Meles meles", "habitat": "Woodland and hedgerowed farmland", "range": "Europe and western Asia", "about": "A social burrower with a striped face, living in large ancestral tunnel systems called setts."},
+    "North American River Otter": {"sci": "Lontra canadensis", "habitat": "Rivers, lakes and coastal marshes", "range": "Canada and the USA", "about": "A playful aquatic hunter; its trails often include belly slides in mud or snow between webbed 5-toed prints."},
+    "Eurasian Otter": {"sci": "Lutra lutra", "habitat": "Clean rivers, lakes and coasts", "range": "Europe, Asia and North Africa", "about": "A shy, mostly nocturnal otter whose presence indicates healthy waterways."},
+    "Fisher": {"sci": "Pekania pennanti", "habitat": "Dense northern forests", "range": "Canada and northern USA", "about": "A large dark marten (2-6 kg), agile in trees and one of the few predators that regularly kills porcupines."},
+    "American Marten": {"sci": "Martes americana", "habitat": "Mature conifer forests", "range": "Canada, Alaska and northern US mountains", "about": "A cat-sized tree-dwelling hunter with a pale throat patch; bounds across snow leaving paired prints."},
+    "Wolverine": {"sci": "Gulo gulo", "habitat": "Remote tundra and alpine wilderness", "range": "Arctic and subarctic North America, Europe and Asia", "about": "The largest land weasel (8-18 kg), legendarily strong for its size, roaming enormous snowy territories."},
+    "Long-Tailed Weasel": {"sci": "Neogale frenata", "habitat": "Fields, woodlands and farmland", "range": "Southern Canada to Bolivia", "about": "A slender bounding hunter of rodents; northern populations turn white in winter."},
+    "Striped Skunk": {"sci": "Mephitis mephitis", "habitat": "Woodland edges, fields and suburbs", "range": "Southern Canada to northern Mexico", "about": "Famous for its black-and-white warning coat and defensive spray; waddles leaving flat-footed clawed prints."},
+    "Western Spotted Skunk": {"sci": "Spilogale gracilis", "habitat": "Rocky canyons, scrub and farmland", "range": "Western USA and Mexico", "about": "A small agile skunk that performs a handstand before spraying."},
+    "American Hog-Nosed Skunk": {"sci": "Conepatus leuconotus", "habitat": "Canyons, scrub and semi-arid grassland", "range": "Southwestern USA to Nicaragua", "about": "The largest skunk, with a bare pig-like snout used to root for insects; entirely white back stripe."},
+    "Common Raccoon": {"sci": "Procyon lotor", "habitat": "Woodlands near water; thrives in cities", "range": "North and Central America; introduced in Europe and Japan", "about": "A highly dexterous omnivore whose hand-shaped tracks are among the easiest of all to recognize."},
+    "Virginia Opossum": {"sci": "Didelphis virginiana", "habitat": "Woodlands, farmland and suburbs", "range": "Eastern and western USA to Central America", "about": "North America's only marsupial; plays dead when threatened, and its rear track shows a sideways thumb."},
+    "Desert Cottontail": {"sci": "Sylvilagus audubonii", "habitat": "Deserts, scrub and grassland", "range": "Southwestern USA and northern Mexico", "about": "A small cottontail that shelters under cactus and shrubs, active at dawn and dusk."},
+    "Eastern Cottontail": {"sci": "Sylvilagus floridanus", "habitat": "Fields, brush and gardens", "range": "Eastern North America to South America", "about": "The classic backyard rabbit of eastern North America, breeding several times a year."},
+    "Brush Rabbit": {"sci": "Sylvilagus bachmani", "habitat": "Dense coastal scrub and chaparral", "range": "Pacific coast from Oregon to Baja California", "about": "A small shy cottontail that rarely strays more than a few meters from thick cover."},
+    "Snowshoe Hare": {"sci": "Lepus americanus", "habitat": "Boreal and mountain forests", "range": "Canada, Alaska and northern USA", "about": "Turns white in winter and brown in summer; its huge furry hind feet leave unmistakable snow tracks."},
+    "Black-Tailed Jackrabbit": {"sci": "Lepus californicus", "habitat": "Deserts, prairies and farmland", "range": "Western USA and Mexico", "about": "A long-eared hare that can sprint 60 km/h; hop groups can span several meters at speed."},
+    "Brown Hare": {"sci": "Lepus europaeus", "habitat": "Open farmland and grassland", "range": "Europe and western Asia; introduced widely", "about": "Famous for springtime 'boxing' matches; relies on raw speed in open fields rather than burrows."},
+    "Eastern Gray Squirrel": {"sci": "Sciurus carolinensis", "habitat": "Deciduous woodland and city parks", "range": "Eastern North America; introduced in Europe", "about": "The familiar park squirrel; buries thousands of nuts each autumn and forgets many, planting trees."},
+    "Western Gray Squirrel": {"sci": "Sciurus griseus", "habitat": "Oak and pine forests", "range": "Pacific coast states of the USA", "about": "A large silvery tree squirrel, shyer than its eastern cousin."},
+    "Fox Squirrel": {"sci": "Sciurus niger", "habitat": "Open woodland and urban areas", "range": "Eastern and central USA", "about": "The largest North American tree squirrel, with rusty-orange underparts."},
+    "American Red Squirrel": {"sci": "Tamiasciurus hudsonicus", "habitat": "Conifer forests", "range": "Canada, Alaska and northern USA", "about": "A small, loud territorial squirrel that piles conifer cones into large larders called middens."},
+    "Douglas- Squirrel": {"sci": "Tamiasciurus douglasii", "habitat": "Pacific conifer forests", "range": "Pacific Northwest of North America", "about": "A chattering little conifer-cone specialist, the western counterpart of the red squirrel.", "display_name": "Douglas' Squirrel"},
+    "Eurasian Red Squirrel": {"sci": "Sciurus vulgaris", "habitat": "Conifer and mixed woodland", "range": "Europe and northern Asia", "about": "Europe's native tufty-eared tree squirrel, displaced in Britain by introduced gray squirrels."},
+    "California Ground Squirrel": {"sci": "Otospermophilus beecheyi", "habitat": "Open grassland, fields and roadsides", "range": "California, Oregon and Baja California", "about": "A burrow-digging ground squirrel that stands upright to watch for hawks and snakes."},
+    "White-Tailed Antelope Squirrel": {"sci": "Ammospermophilus leucurus", "habitat": "Deserts and arid scrub", "range": "Southwestern USA and Baja California", "about": "A tiny desert ground squirrel that runs with its white tail arched over its back like a sunshade."},
+    "Eastern Chipmunk": {"sci": "Tamias striatus", "habitat": "Deciduous forests and gardens", "range": "Eastern North America", "about": "A striped burrower with cheek pouches that can triple the width of its head when full."},
+    "Merriam-S Chipmunk": {"sci": "Neotamias merriami", "habitat": "Chaparral and oak woodland", "range": "Central and southern California", "about": "A gray-brown Californian chipmunk of brushy slopes.", "display_name": "Merriam's Chipmunk"},
+    "Desert Kangaroo Rat": {"sci": "Dipodomys deserti", "habitat": "Sandy deserts with dunes", "range": "Southwestern US deserts", "about": "Hops on oversized hind legs like a tiny kangaroo and never needs to drink — it makes water from seeds."},
+    "Botta-S Pocket Gopher": {"sci": "Thomomys bottae", "habitat": "Underground in soils from valleys to mountains", "range": "Western USA and Mexico", "about": "Spends nearly its whole life in tunnels it digs; surface sign is fan-shaped soil mounds.", "display_name": "Botta's Pocket Gopher"},
+    "Hispid Cotton Rat": {"sci": "Sigmodon hispidus", "habitat": "Dense grassy fields", "range": "Southern USA to South America", "about": "A chunky grass-runway builder and one of the most abundant mammals of southern US fields."},
+    "Black Rat": {"sci": "Rattus rattus", "habitat": "Buildings, ships, trees and fields", "range": "Worldwide near humans", "about": "A climbing rat that spread worldwide on ships; slimmer and longer-tailed than the brown rat."},
+    "Brown Rat": {"sci": "Rattus norvegicus", "habitat": "Cities, sewers, farms and riverbanks", "range": "Worldwide near humans", "about": "The common burrow-digging city rat and the ancestor of laboratory rats."},
+    "American Beaver": {"sci": "Castor canadensis", "habitat": "Streams, ponds and lakes", "range": "North America", "about": "Nature's engineer: fells trees and builds dams and lodges; huge webbed rear tracks plus tail drag."},
+    "Eurasian Beaver": {"sci": "Castor fiber", "habitat": "Rivers and wetlands", "range": "Europe and parts of Asia", "about": "Hunted nearly to extinction, now successfully reintroduced across much of Europe."},
+    "North American Porcupine": {"sci": "Erethizon dorsatum", "habitat": "Forests of all kinds", "range": "Canada, Alaska, western and northeastern USA", "about": "A slow tree-climbing rodent defended by about 30,000 barbed quills; walks with a toed-in waddle."},
+    "Coypu": {"sci": "Myocastor coypus", "habitat": "Marshes and slow waterways", "range": "Native to South America; invasive in North America and Europe", "about": "A large semi-aquatic rodent (also called nutria) with webbed hind feet and orange front teeth."},
+    "Groundhog": {"sci": "Marmota monax", "habitat": "Field edges and open woodland", "range": "Eastern and central North America", "about": "Also called woodchuck; a burrowing marmot that hibernates deeply through winter."},
+    "Nine-Banded Armadillo": {"sci": "Dasypus novemcinctus", "habitat": "Woodlands, scrub and fields with soft soil", "range": "Southern USA to South America", "about": "Armored in bony plates, digs for insects, and always gives birth to identical quadruplets."},
+    "Wild Turkey": {"sci": "Meleagris gallopavo", "habitat": "Open forests and field edges", "range": "USA and Mexico", "about": "A large ground bird restored from near-extinction; males fan their tails and gobble in spring. Tracks can exceed 10 cm."},
+    "California Quail": {"sci": "Callipepla californica", "habitat": "Scrub, chaparral and suburbs", "range": "Western USA and Baja California", "about": "A plump ground bird with a comma-shaped head plume, moving in groups called coveys."},
+    "Ruffed Grouse": {"sci": "Bonasa umbellus", "habitat": "Young mixed forests", "range": "Canada, Alaska and northern USA", "about": "Males 'drum' the air with their wings in spring; grows comb-like snowshoe fringes on its toes in winter."},
+    "Ring-Necked Pheasant": {"sci": "Phasianus colchicus", "habitat": "Farmland and grassy cover", "range": "Native to Asia; introduced across Europe and North America", "about": "A spectacular long-tailed game bird; males are iridescent with a white neck ring."},
+    "Greater Roadrunner": {"sci": "Geococcyx californianus", "habitat": "Deserts and scrub", "range": "Southwestern USA and Mexico", "about": "A ground cuckoo that sprints after lizards and snakes at 30 km/h, leaving X-shaped tracks."},
+    "Northern Flicker": {"sci": "Colaptes auratus", "habitat": "Open woodland and lawns", "range": "North and Central America", "about": "An unusual woodpecker that feeds mostly on the ground, lapping up ants."},
+    "American Crow": {"sci": "Corvus brachyrhynchos", "habitat": "Almost everywhere: fields, forests, cities", "range": "North America", "about": "A highly intelligent, social bird; walks rather than hops, leaving alternating 3-forward-1-back tracks."},
+    "Common Raven": {"sci": "Corvus corax", "habitat": "Mountains, deserts, coasts and tundra", "range": "Across the Northern Hemisphere", "about": "The largest songbird, a renowned problem-solver; its tracks are like a crow's but noticeably bigger."},
+    "Blue Jay": {"sci": "Cyanocitta cristata", "habitat": "Oak woodland and suburbs", "range": "Eastern and central North America", "about": "A bold crested blue bird and famous acorn hoarder that can mimic hawk calls."},
+    "American Robin": {"sci": "Turdus migratorius", "habitat": "Lawns, gardens and open woods", "range": "North America", "about": "The familiar red-breasted thrush seen tugging earthworms from lawns."},
+    "Dark-Eyed Junco": {"sci": "Junco hyemalis", "habitat": "Forest floors and winter feeders", "range": "North America", "about": "A small gray 'snowbird' sparrow that hops, leaving tiny paired tracks under feeders."},
+    "Rock Pigeon": {"sci": "Columba livia", "habitat": "Cities and cliffs", "range": "Worldwide in urban areas", "about": "The city pigeon, descended from Mediterranean cliff-nesters; walks with a bobbing head."},
+    "Mourning Dove": {"sci": "Zenaida macroura", "habitat": "Open country, farms and suburbs", "range": "North and Central America", "about": "A slim dove named for its soft sorrowful cooing; one of the most abundant North American birds."},
+    "Canada Goose": {"sci": "Branta canadensis", "habitat": "Lakes, parks and fields", "range": "North America; introduced in Europe", "about": "A large black-necked goose that flies in V-formations; big webbed tracks crowd muddy shorelines."},
+    "Ring-Billed Gull": {"sci": "Larus delawarensis", "habitat": "Lakes, rivers, coasts and parking lots", "range": "North America", "about": "The common inland 'seagull' of North America, named for the black band on its bill."},
+    "Brown Pelican": {"sci": "Pelecanus occidentalis", "habitat": "Coastal waters and beaches", "range": "American coastlines from the USA to South America", "about": "A huge coastal bird that plunge-dives for fish; all four toes are joined by webbing."},
+    "Great Blue Heron": {"sci": "Ardea herodias", "habitat": "Marshes, riverbanks and shorelines", "range": "North and Central America", "about": "A tall, patient fish-hunter; its 15+ cm four-toed track with a long stride is a shoreline classic."},
+    "Spotted Sandpiper": {"sci": "Actitis macularius", "habitat": "Stream and lake edges", "range": "North, Central and South America", "about": "A small teetering shorebird that constantly bobs its tail; leaves strings of tiny tracks in wet mud."},
+    "Great Horned Owl": {"sci": "Bubo virginianus", "habitat": "Forests, deserts and city parks", "range": "The Americas", "about": "A powerful nocturnal hunter with ear tufts; even skunks are on its menu. Ground tracks are a rare find."},
+    "Burrowing Owl": {"sci": "Athene cunicularia", "habitat": "Open grassland and prairie-dog towns", "range": "Western North America to South America", "about": "A long-legged little owl that lives underground in borrowed burrows and hunts on foot — one of the few owls that leaves many tracks."},
+    "Turkey Vulture": {"sci": "Cathartes aura", "habitat": "Open country, roadsides", "range": "Southern Canada to South America", "about": "A soaring scavenger with an extraordinary sense of smell; often walks at carcasses, leaving large tracks."},
+    "Western Toad": {"sci": "Anaxyrus boreas", "habitat": "Mountain meadows, forests and ponds", "range": "Western North America", "about": "A warty amphibian that walks more than it hops, leaving tiny 4/5-toed prints at muddy pond edges."}
+  }
+}

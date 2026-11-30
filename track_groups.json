@@ -1,0 +1,157 @@
+{
+ "groups": {
+  "Reptile & Amphibian": [
+   "American Alligator",
+   "American Bullfrog",
+   "American Toad",
+   "Western Toad"
+  ],
+  "Weasel family": [
+   "American Badger",
+   "American Marten",
+   "American Mink",
+   "Eurasian Otter",
+   "Eurasian Pine Marten",
+   "European Badger",
+   "Fisher",
+   "Least Weasel",
+   "Long-Tailed Weasel",
+   "North American River Otter",
+   "Short-Tailed Weasel",
+   "Wolverine"
+  ],
+  "Large rodent": [
+   "American Beaver",
+   "Coypu",
+   "Eurasian Beaver",
+   "Groundhog",
+   "North American Porcupine",
+   "Yellow-Bellied Marmot"
+  ],
+  "Hoofed animal": [
+   "American Bison",
+   "Bighorn Sheep",
+   "Collared Peccary",
+   "Domestic Cattle",
+   "Domestic Horse",
+   "Moose",
+   "Mule Deer",
+   "Red Deer",
+   "Roosevelt Elk",
+   "Western Roe Deer",
+   "White-Tailed Deer",
+   "Wild Boar"
+  ],
+  "Bear": [
+   "American Black Bear",
+   "Brown Bear"
+  ],
+  "Webbed waterbird": [
+   "American Coot",
+   "Brown Pelican",
+   "Canada Goose",
+   "Mallard",
+   "Ring-Billed Gull",
+   "Wood Duck"
+  ],
+  "Songbird & Dove": [
+   "American Crow",
+   "American Robin",
+   "Blue Jay",
+   "California Scrub-Jay",
+   "California Thrasher",
+   "California Towhee",
+   "Common Raven",
+   "Dark-Eyed Junco",
+   "Great-Tailed Grackle",
+   "Mourning Dove",
+   "Rock Pigeon",
+   "Song Sparrow",
+   "Steller-S Jay"
+  ],
+  "Skunk": [
+   "American Hog-Nosed Skunk",
+   "Striped Skunk",
+   "Western Spotted Skunk"
+  ],
+  "Small rodent": [
+   "American Red Squirrel",
+   "Black Rat",
+   "Botta-S Pocket Gopher",
+   "Brown Rat",
+   "California Ground Squirrel",
+   "California Vole",
+   "Desert Kangaroo Rat",
+   "Douglas- Squirrel",
+   "Dusky-Footed Woodrat",
+   "Eastern Chipmunk",
+   "Eastern Fox Squirrel",
+   "Eastern Gray Squirrel",
+   "Eurasian Red Squirrel",
+   "Fox Squirrel",
+   "Hispid Cotton Rat",
+   "Meadow Jumping Mouse",
+   "Merriam-S Chipmunk",
+   "Western Gray Squirrel",
+   "White-Tailed Antelope Squirrel"
+  ],
+  "Wading/shore bird": [
+   "American Woodcock",
+   "Black-Bellied Plover",
+   "Great Blue Heron",
+   "Green Heron",
+   "Long-Billed Curlew",
+   "Spotted Sandpiper"
+  ],
+  "Raptor & Owl": [
+   "Bald Eagle",
+   "Burrowing Owl",
+   "Great Horned Owl",
+   "Turkey Vulture"
+  ],
+  "Rabbit & Hare": [
+   "Black-Tailed Jackrabbit",
+   "Brown Hare",
+   "Brush Rabbit",
+   "Desert Cottontail",
+   "Eastern Cottontail",
+   "European Rabbit",
+   "Mountain Hare",
+   "Snowshoe Hare"
+  ],
+  "Feline (cat family)": [
+   "Bobcat",
+   "Canada Lynx",
+   "Domestic Cat",
+   "Eurasian Lynx",
+   "Mountain Lion"
+  ],
+  "Game bird": [
+   "California Quail",
+   "Hazel Grouse",
+   "Ring-Necked Pheasant",
+   "Ruffed Grouse",
+   "Wild Turkey"
+  ],
+  "Raccoon & Opossum": [
+   "Common Raccoon",
+   "Eastern Raccoon",
+   "Virginia Opossum"
+  ],
+  "Canine (dog family)": [
+   "Coyote",
+   "Domestic Dog",
+   "Gray Fox",
+   "Gray Wolf",
+   "Kit Fox",
+   "Red Fox"
+  ],
+  "X-track bird (zygodactyl)": [
+   "Greater Roadrunner",
+   "Northern Flicker"
+  ],
+  "Armadillo": [
+   "Nine-Banded Armadillo"
+  ]
+ }
+}

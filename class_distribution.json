@@ -1,0 +1,1055 @@
+[
+ {
+  "id": 0,
+  "species": "American Alligator",
+  "order": "Crocodilia",
+  "family": "Alligatoridae",
+  "train": 12,
+  "valid": 2,
+  "test": 4
+ },
+ {
+  "id": 1,
+  "species": "American Badger",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 46,
+  "valid": 7,
+  "test": 13
+ },
+ {
+  "id": 2,
+  "species": "American Beaver",
+  "order": "Rodentia",
+  "family": "Castoridae",
+  "train": 84,
+  "valid": 12,
+  "test": 24
+ },
+ {
+  "id": 3,
+  "species": "American Bison",
+  "order": "Artiodactyla",
+  "family": "Bovidae",
+  "train": 12,
+  "valid": 2,
+  "test": 4
+ },
+ {
+  "id": 4,
+  "species": "American Black Bear",
+  "order": "Carnivora",
+  "family": "Ursidae",
+  "train": 217,
+  "valid": 31,
+  "test": 62
+ },
+ {
+  "id": 5,
+  "species": "American Bullfrog",
+  "order": "Anura",
+  "family": "Ranidae",
+  "train": 9,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 6,
+  "species": "American Coot",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "train": 10,
+  "valid": 1,
+  "test": 3
+ },
+ {
+  "id": 7,
+  "species": "American Crow",
+  "order": "Passeriformes",
+  "family": "Corvidae",
+  "train": 103,
+  "valid": 15,
+  "test": 30
+ },
+ {
+  "id": 8,
+  "species": "American Hog-Nosed Skunk",
+  "order": "Carnivora",
+  "family": "Mephitidae",
+  "train": 20,
+  "valid": 3,
+  "test": 6
+ },
+ {
+  "id": 9,
+  "species": "American Marten",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 15,
+  "valid": 2,
+  "test": 4
+ },
+ {
+  "id": 10,
+  "species": "American Mink",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 101,
+  "valid": 14,
+  "test": 29
+ },
+ {
+  "id": 11,
+  "species": "American Red Squirrel",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 44,
+  "valid": 6,
+  "test": 12
+ },
+ {
+  "id": 12,
+  "species": "American Robin",
+  "order": "Passeriformes",
+  "family": "Turdidae",
+  "train": 24,
+  "valid": 4,
+  "test": 7
+ },
+ {
+  "id": 13,
+  "species": "American Toad",
+  "order": "Anura",
+  "family": "Bufonidae",
+  "train": 6,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 14,
+  "species": "American Woodcock",
+  "order": "Charadriiformes",
+  "family": "Scolopacidae",
+  "train": 2,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 15,
+  "species": "Bald Eagle",
+  "order": "Accipitriformes",
+  "family": "Accipitridae",
+  "train": 13,
+  "valid": 2,
+  "test": 4
+ },
+ {
+  "id": 16,
+  "species": "Bighorn Sheep",
+  "order": "Artiodactyla",
+  "family": "Bovidae",
+  "train": 43,
+  "valid": 6,
+  "test": 13
+ },
+ {
+  "id": 17,
+  "species": "Black Rat",
+  "order": "Rodentia",
+  "family": "Muridae",
+  "train": 29,
+  "valid": 4,
+  "test": 8
+ },
+ {
+  "id": 18,
+  "species": "Black-Bellied Plover",
+  "order": "Charadriiformes",
+  "family": "Charadriidae",
+  "train": 11,
+  "valid": 1,
+  "test": 4
+ },
+ {
+  "id": 19,
+  "species": "Black-Tailed Jackrabbit",
+  "order": "Lagomorpha",
+  "family": "Leporidae",
+  "train": 58,
+  "valid": 8,
+  "test": 15
+ },
+ {
+  "id": 20,
+  "species": "Blue Jay",
+  "order": "Passeriformes",
+  "family": "Corvidae",
+  "train": 15,
+  "valid": 2,
+  "test": 4
+ },
+ {
+  "id": 21,
+  "species": "Bobcat",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "train": 181,
+  "valid": 26,
+  "test": 52
+ },
+ {
+  "id": 22,
+  "species": "Botta-S Pocket Gopher",
+  "order": "Rodentia",
+  "family": "Geomyidae",
+  "train": 20,
+  "valid": 2,
+  "test": 5
+ },
+ {
+  "id": 23,
+  "species": "Brown Bear",
+  "order": "Carnivora",
+  "family": "Ursidae",
+  "train": 86,
+  "valid": 12,
+  "test": 25
+ },
+ {
+  "id": 24,
+  "species": "Brown Hare",
+  "order": "Lagomorpha",
+  "family": "Leporidae",
+  "train": 16,
+  "valid": 2,
+  "test": 5
+ },
+ {
+  "id": 25,
+  "species": "Brown Pelican",
+  "order": "Pelecaniformes",
+  "family": "Pelecanidae",
+  "train": 23,
+  "valid": 3,
+  "test": 6
+ },
+ {
+  "id": 26,
+  "species": "Brown Rat",
+  "order": "Rodentia",
+  "family": "Muridae",
+  "train": 19,
+  "valid": 3,
+  "test": 5
+ },
+ {
+  "id": 27,
+  "species": "Brush Rabbit",
+  "order": "Lagomorpha",
+  "family": "Leporidae",
+  "train": 35,
+  "valid": 5,
+  "test": 10
+ },
+ {
+  "id": 28,
+  "species": "Burrowing Owl",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "train": 20,
+  "valid": 3,
+  "test": 6
+ },
+ {
+  "id": 29,
+  "species": "California Ground Squirrel",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 91,
+  "valid": 13,
+  "test": 26
+ },
+ {
+  "id": 30,
+  "species": "California Quail",
+  "order": "Galliformes",
+  "family": "Odontophoridae",
+  "train": 62,
+  "valid": 9,
+  "test": 18
+ },
+ {
+  "id": 31,
+  "species": "California Scrub-Jay",
+  "order": "Passeriformes",
+  "family": "Corvidae",
+  "train": 14,
+  "valid": 2,
+  "test": 4
+ },
+ {
+  "id": 32,
+  "species": "California Thrasher",
+  "order": "Passeriformes",
+  "family": "Mimidae",
+  "train": 8,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 33,
+  "species": "California Towhee",
+  "order": "Passeriformes",
+  "family": "Passerellidae",
+  "train": 13,
+  "valid": 1,
+  "test": 3
+ },
+ {
+  "id": 34,
+  "species": "California Vole",
+  "order": "Rodentia",
+  "family": "Cricetidae",
+  "train": 6,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 35,
+  "species": "Canada Goose",
+  "order": "Anseriformes",
+  "family": "Anatidae",
+  "train": 42,
+  "valid": 6,
+  "test": 12
+ },
+ {
+  "id": 36,
+  "species": "Canada Lynx",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "train": 46,
+  "valid": 6,
+  "test": 13
+ },
+ {
+  "id": 37,
+  "species": "Collared Peccary",
+  "order": "Artiodactyla",
+  "family": "Tayassuidae",
+  "train": 33,
+  "valid": 5,
+  "test": 9
+ },
+ {
+  "id": 38,
+  "species": "Common Raccoon",
+  "order": "Carnivora",
+  "family": "Procyonidae",
+  "train": 164,
+  "valid": 23,
+  "test": 47
+ },
+ {
+  "id": 39,
+  "species": "Common Raven",
+  "order": "Passeriformes",
+  "family": "Corvidae",
+  "train": 43,
+  "valid": 6,
+  "test": 13
+ },
+ {
+  "id": 40,
+  "species": "Coyote",
+  "order": "Carnivora",
+  "family": "Canidae",
+  "train": 121,
+  "valid": 17,
+  "test": 35
+ },
+ {
+  "id": 41,
+  "species": "Coypu",
+  "order": "Rodentia",
+  "family": "Myocastoridae",
+  "train": 47,
+  "valid": 7,
+  "test": 14
+ },
+ {
+  "id": 42,
+  "species": "Dark-Eyed Junco",
+  "order": "Passeriformes",
+  "family": "Passerellidae",
+  "train": 22,
+  "valid": 3,
+  "test": 6
+ },
+ {
+  "id": 43,
+  "species": "Desert Cottontail",
+  "order": "Lagomorpha",
+  "family": "Leporidae",
+  "train": 93,
+  "valid": 13,
+  "test": 27
+ },
+ {
+  "id": 44,
+  "species": "Desert Kangaroo Rat",
+  "order": "Rodentia",
+  "family": "Heteromyidae",
+  "train": 51,
+  "valid": 7,
+  "test": 15
+ },
+ {
+  "id": 45,
+  "species": "Domestic Cat",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "train": 118,
+  "valid": 17,
+  "test": 29
+ },
+ {
+  "id": 46,
+  "species": "Domestic Cattle",
+  "order": "Artiodactyla",
+  "family": "Bovidae",
+  "train": 9,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 47,
+  "species": "Domestic Dog",
+  "order": "Carnivora",
+  "family": "Canidae",
+  "train": 35,
+  "valid": 5,
+  "test": 10
+ },
+ {
+  "id": 48,
+  "species": "Domestic Horse",
+  "order": "Perissodactyla",
+  "family": "Equidae",
+  "train": 4,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 49,
+  "species": "Douglas- Squirrel",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 16,
+  "valid": 2,
+  "test": 4
+ },
+ {
+  "id": 50,
+  "species": "Dusky-Footed Woodrat",
+  "order": "Rodentia",
+  "family": "Cricetidae",
+  "train": 9,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 51,
+  "species": "Eastern Chipmunk",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 37,
+  "valid": 5,
+  "test": 10
+ },
+ {
+  "id": 52,
+  "species": "Eastern Cottontail",
+  "order": "Lagomorpha",
+  "family": "Leporidae",
+  "train": 47,
+  "valid": 7,
+  "test": 14
+ },
+ {
+  "id": 53,
+  "species": "Eastern Fox Squirrel",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 5,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 54,
+  "species": "Eastern Gray Squirrel",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 64,
+  "valid": 9,
+  "test": 18
+ },
+ {
+  "id": 55,
+  "species": "Eastern Raccoon",
+  "order": "Carnivora",
+  "family": "Procyonidae",
+  "train": 10,
+  "valid": 2,
+  "test": 3
+ },
+ {
+  "id": 56,
+  "species": "Eurasian Beaver",
+  "order": "Rodentia",
+  "family": "Castoridae",
+  "train": 23,
+  "valid": 3,
+  "test": 6
+ },
+ {
+  "id": 57,
+  "species": "Eurasian Lynx",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "train": 49,
+  "valid": 7,
+  "test": 14
+ },
+ {
+  "id": 58,
+  "species": "Eurasian Otter",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 44,
+  "valid": 6,
+  "test": 13
+ },
+ {
+  "id": 59,
+  "species": "Eurasian Pine Marten",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 5,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 60,
+  "species": "Eurasian Red Squirrel",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 70,
+  "valid": 10,
+  "test": 20
+ },
+ {
+  "id": 61,
+  "species": "European Badger",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 70,
+  "valid": 10,
+  "test": 20
+ },
+ {
+  "id": 62,
+  "species": "European Rabbit",
+  "order": "Lagomorpha",
+  "family": "Leporidae",
+  "train": 4,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 63,
+  "species": "Fisher",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 51,
+  "valid": 7,
+  "test": 15
+ },
+ {
+  "id": 64,
+  "species": "Fox Squirrel",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 39,
+  "valid": 6,
+  "test": 12
+ },
+ {
+  "id": 65,
+  "species": "Gray Fox",
+  "order": "Carnivora",
+  "family": "Canidae",
+  "train": 170,
+  "valid": 26,
+  "test": 49
+ },
+ {
+  "id": 66,
+  "species": "Gray Wolf",
+  "order": "Carnivora",
+  "family": "Canidae",
+  "train": 201,
+  "valid": 29,
+  "test": 57
+ },
+ {
+  "id": 67,
+  "species": "Great Blue Heron",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "train": 66,
+  "valid": 9,
+  "test": 19
+ },
+ {
+  "id": 68,
+  "species": "Great Horned Owl",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "train": 48,
+  "valid": 6,
+  "test": 15
+ },
+ {
+  "id": 69,
+  "species": "Great-Tailed Grackle",
+  "order": "Passeriformes",
+  "family": "Icteridae",
+  "train": 10,
+  "valid": 1,
+  "test": 3
+ },
+ {
+  "id": 70,
+  "species": "Greater Roadrunner",
+  "order": "Cuculiformes",
+  "family": "Cuculidae",
+  "train": 68,
+  "valid": 10,
+  "test": 19
+ },
+ {
+  "id": 71,
+  "species": "Green Heron",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "train": 5,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 72,
+  "species": "Groundhog",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 18,
+  "valid": 3,
+  "test": 5
+ },
+ {
+  "id": 73,
+  "species": "Hazel Grouse",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "train": 2,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 74,
+  "species": "Hispid Cotton Rat",
+  "order": "Rodentia",
+  "family": "Cricetidae",
+  "train": 16,
+  "valid": 2,
+  "test": 5
+ },
+ {
+  "id": 75,
+  "species": "Kit Fox",
+  "order": "Carnivora",
+  "family": "Canidae",
+  "train": 22,
+  "valid": 3,
+  "test": 6
+ },
+ {
+  "id": 76,
+  "species": "Least Weasel",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 9,
+  "valid": 1,
+  "test": 3
+ },
+ {
+  "id": 77,
+  "species": "Long-Billed Curlew",
+  "order": "Charadriiformes",
+  "family": "Scolopacidae",
+  "train": 6,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 78,
+  "species": "Long-Tailed Weasel",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 19,
+  "valid": 3,
+  "test": 6
+ },
+ {
+  "id": 79,
+  "species": "Mallard",
+  "order": "Anseriformes",
+  "family": "Anatidae",
+  "train": 14,
+  "valid": 2,
+  "test": 4
+ },
+ {
+  "id": 80,
+  "species": "Meadow Jumping Mouse",
+  "order": "Rodentia",
+  "family": "Dipodidae",
+  "train": 6,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 81,
+  "species": "Merriam-S Chipmunk",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 30,
+  "valid": 4,
+  "test": 9
+ },
+ {
+  "id": 82,
+  "species": "Moose",
+  "order": "Artiodactyla",
+  "family": "Cervidae",
+  "train": 76,
+  "valid": 12,
+  "test": 22
+ },
+ {
+  "id": 83,
+  "species": "Mountain Hare",
+  "order": "Lagomorpha",
+  "family": "Leporidae",
+  "train": 9,
+  "valid": 1,
+  "test": 3
+ },
+ {
+  "id": 84,
+  "species": "Mountain Lion",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "train": 215,
+  "valid": 31,
+  "test": 62
+ },
+ {
+  "id": 85,
+  "species": "Mourning Dove",
+  "order": "Columbiformes",
+  "family": "Columbidae",
+  "train": 32,
+  "valid": 5,
+  "test": 9
+ },
+ {
+  "id": 86,
+  "species": "Mule Deer",
+  "order": "Artiodactyla",
+  "family": "Cervidae",
+  "train": 133,
+  "valid": 19,
+  "test": 38
+ },
+ {
+  "id": 87,
+  "species": "Nine-Banded Armadillo",
+  "order": "Cingulata",
+  "family": "Dasypodidae",
+  "train": 69,
+  "valid": 10,
+  "test": 20
+ },
+ {
+  "id": 88,
+  "species": "North American Porcupine",
+  "order": "Rodentia",
+  "family": "Erethizontidae",
+  "train": 30,
+  "valid": 4,
+  "test": 9
+ },
+ {
+  "id": 89,
+  "species": "North American River Otter",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 65,
+  "valid": 9,
+  "test": 18
+ },
+ {
+  "id": 90,
+  "species": "Northern Flicker",
+  "order": "Piciformes",
+  "family": "Picidae",
+  "train": 28,
+  "valid": 4,
+  "test": 8
+ },
+ {
+  "id": 91,
+  "species": "Red Deer",
+  "order": "Artiodactyla",
+  "family": "Cervidae",
+  "train": 32,
+  "valid": 4,
+  "test": 9
+ },
+ {
+  "id": 92,
+  "species": "Red Fox",
+  "order": "Carnivora",
+  "family": "Canidae",
+  "train": 67,
+  "valid": 10,
+  "test": 19
+ },
+ {
+  "id": 93,
+  "species": "Ring-Billed Gull",
+  "order": "Charadriiformes",
+  "family": "Laridae",
+  "train": 23,
+  "valid": 3,
+  "test": 7
+ },
+ {
+  "id": 94,
+  "species": "Ring-Necked Pheasant",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "train": 18,
+  "valid": 2,
+  "test": 5
+ },
+ {
+  "id": 95,
+  "species": "Rock Pigeon",
+  "order": "Columbiformes",
+  "family": "Columbidae",
+  "train": 38,
+  "valid": 5,
+  "test": 11
+ },
+ {
+  "id": 96,
+  "species": "Roosevelt Elk",
+  "order": "Artiodactyla",
+  "family": "Cervidae",
+  "train": 12,
+  "valid": 2,
+  "test": 3
+ },
+ {
+  "id": 97,
+  "species": "Ruffed Grouse",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "train": 30,
+  "valid": 4,
+  "test": 8
+ },
+ {
+  "id": 98,
+  "species": "Short-Tailed Weasel",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 4,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 99,
+  "species": "Snowshoe Hare",
+  "order": "Lagomorpha",
+  "family": "Leporidae",
+  "train": 65,
+  "valid": 9,
+  "test": 19
+ },
+ {
+  "id": 100,
+  "species": "Song Sparrow",
+  "order": "Passeriformes",
+  "family": "Passerellidae",
+  "train": 4,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 101,
+  "species": "Spotted Sandpiper",
+  "order": "Charadriiformes",
+  "family": "Scolopacidae",
+  "train": 51,
+  "valid": 7,
+  "test": 15
+ },
+ {
+  "id": 102,
+  "species": "Steller-S Jay",
+  "order": "Passeriformes",
+  "family": "Corvidae",
+  "train": 5,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 103,
+  "species": "Striped Skunk",
+  "order": "Carnivora",
+  "family": "Mephitidae",
+  "train": 83,
+  "valid": 12,
+  "test": 24
+ },
+ {
+  "id": 104,
+  "species": "Turkey Vulture",
+  "order": "Accipitriformes",
+  "family": "Cathartidae",
+  "train": 24,
+  "valid": 4,
+  "test": 5
+ },
+ {
+  "id": 105,
+  "species": "Virginia Opossum",
+  "order": "Didelphimorphia",
+  "family": "Didelphidae",
+  "train": 86,
+  "valid": 12,
+  "test": 25
+ },
+ {
+  "id": 106,
+  "species": "Western Gray Squirrel",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 44,
+  "valid": 6,
+  "test": 13
+ },
+ {
+  "id": 107,
+  "species": "Western Roe Deer",
+  "order": "Artiodactyla",
+  "family": "Cervidae",
+  "train": 66,
+  "valid": 9,
+  "test": 19
+ },
+ {
+  "id": 108,
+  "species": "Western Spotted Skunk",
+  "order": "Carnivora",
+  "family": "Mephitidae",
+  "train": 40,
+  "valid": 6,
+  "test": 11
+ },
+ {
+  "id": 109,
+  "species": "Western Toad",
+  "order": "Anura",
+  "family": "Bufonidae",
+  "train": 19,
+  "valid": 3,
+  "test": 5
+ },
+ {
+  "id": 110,
+  "species": "White-Tailed Antelope Squirrel",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 38,
+  "valid": 5,
+  "test": 11
+ },
+ {
+  "id": 111,
+  "species": "White-Tailed Deer",
+  "order": "Artiodactyla",
+  "family": "Cervidae",
+  "train": 66,
+  "valid": 10,
+  "test": 19
+ },
+ {
+  "id": 112,
+  "species": "Wild Boar",
+  "order": "Artiodactyla",
+  "family": "Suidae",
+  "train": 79,
+  "valid": 12,
+  "test": 25
+ },
+ {
+  "id": 113,
+  "species": "Wild Turkey",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "train": 154,
+  "valid": 22,
+  "test": 44
+ },
+ {
+  "id": 114,
+  "species": "Wolverine",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "train": 32,
+  "valid": 4,
+  "test": 9
+ },
+ {
+  "id": 115,
+  "species": "Wood Duck",
+  "order": "Anseriformes",
+  "family": "Anatidae",
+  "train": 7,
+  "valid": 1,
+  "test": 2
+ },
+ {
+  "id": 116,
+  "species": "Yellow-Bellied Marmot",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "train": 6,
+  "valid": 1,
+  "test": 2
+ }
+]
